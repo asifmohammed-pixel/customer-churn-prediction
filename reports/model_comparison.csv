@@ -1,0 +1,6 @@
+model,cv_roc_auc,cv_auc_std,cv_f1,best_params
+Gradient Boosting,0.9366791057850661,0.005488480853890899,0.7745507225553273,"{'model__learning_rate': 0.03, 'model__max_iter': 100, 'model__max_leaf_nodes': 15}"
+Random Forest,0.9280814401603343,0.009991231994503809,0.7524630527630605,"{'model__max_depth': 12, 'model__min_samples_leaf': 1}"
+Logistic Regression,0.9175340709029163,0.009858349558999467,0.7465052491577923,{'model__C': 10}
+Decision Tree,0.9104582381605129,0.0054859687124485515,0.7256488489952428,"{'model__max_depth': 6, 'model__min_samples_leaf': 30}"
+Baseline (majority class),0.5,0.0,0.0,{}

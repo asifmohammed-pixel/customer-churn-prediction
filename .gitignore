@@ -1,0 +1,17 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Local customer datasets
+data/*.csv
+
+# Individual customer reports
+reports/at_risk_customers.csv
+reports/predictions.csv
